@@ -4,6 +4,9 @@
 * Finish the development (fix all issues, or assign the 'wontfix' tag)
 * Host the app with [heroku](https://www.heroku.com)
 * Submit an article describing ViroCon to [SoftwareX](https://www.journals.elsevier.com/softwarex)
+* Offer thesis or student projects, which enhance ViroCon with:
+  * Define probability models based on a data set like 'coastDat-1' for all grid points and offer users these probablity models
+  * Compute probablity models with multivariate kernel density estimation
 
 ## Literature related to ViroCon:
 

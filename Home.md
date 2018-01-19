@@ -1,0 +1,12 @@
+# ViroCon wiki
+
+## Plan for ViroCon
+* Finish the development (fix all issues, or assign the 'wontfix' tag)
+* Host the app with [heroku](https://www.heroku.com)
+* Submit an article describing ViroCon to [SoftwareX](https://www.journals.elsevier.com/softwarex)
+
+## Literature related to ViroCon:
+
+* S. Winterstein, T. Ude, C. Cornell, P. Bjerager, S. Haver (1993): Environmental parameters for extreme response: inverse FORM with omission factors, in: Proceedings, ICOSSAR-93. Innsbruck, Austria, 1993. 
+* [Det Norske Veritas (2010): Recommended practice - DNV-RP-C205 Environmental conditions and environmental loads. Technical report.](https://rules.dnvgl.com/docs/pdf/dnv/codes/docs/2010-10/rp-c205.pdf)
+* [A.F. Haselsteiner, J.-H. Ohlendorf, W. Wosniok, K.-D. Thoben (2017): Deriving environmental contours from highest density regions, Coastal Engineering 123, 42-51. ](https://doi.org/10.1016/j.coastaleng.2017.03.002)

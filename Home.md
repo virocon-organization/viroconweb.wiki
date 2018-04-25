@@ -3,13 +3,22 @@
 ## Plan for ViroCon
 * Finish the development (fix all issues, or assign the 'wontfix' tag)
 * Host the app with [heroku](https://www.heroku.com)
-* Submit an article describing ViroCon to [SoftwareX](https://www.journals.elsevier.com/softwarex), similar articles:
-  * Web-based software: https://www.sciencedirect.com/science/article/pii/S2352711017300626
-  * Software dealing with reliabiltity: https://www.sciencedirect.com/science/article/pii/S2352711017300584
-  * Popular article of a python software: https://www.sciencedirect.com/science/article/pii/S2352711016300395
+* Submit an article describing ViroCon to [SoftwareX](https://www.journals.elsevier.com/softwarex)
+  * Guide for authors: https://www.elsevier.com/journals/softwarex/2352-7110/guide-for-authors
+  * Form for the reviewers: https://www.elsevier.com/__data/assets/pdf_file/0010/97066/ReviewerForm.pdf , some questions:
+    * Is the empirical evaluation (and possible comparison with past work) clear and concise?
+    * Is the documentation of sufficient quality and completeness?
+    * Is there a user manual/installation guide available? If so, is this complete and of sufficient
+quality?
+    * Is the reviewer able to build, deploy, install and run the software following the documentation?
+    * Does the software provide a testing environment, with (automated) testing procedures?
+  * Similar articles:
+    * Web-based software: https://www.sciencedirect.com/science/article/pii/S2352711017300626
+    * Software dealing with reliabiltity: https://www.sciencedirect.com/science/article/pii/S2352711017300584
+    * Popular article of a python software: https://www.sciencedirect.com/science/article/pii/S2352711016300395
 * Offer thesis or student projects, which enhance ViroCon with:
-  * Define probability models based on a data set like 'coastDat-1' for all grid points and offer users these probablity models
-  * Allow users to compute probablity models using multivariate kernel density estimation
+  * Define probabilistic models based on a data set like 'coastDat-1' for all grid points and offer users these probabilistic models
+  * Allow users to compute probabilistic models using multivariate kernel density estimation
 
 ## Literature related to ViroCon:
 
